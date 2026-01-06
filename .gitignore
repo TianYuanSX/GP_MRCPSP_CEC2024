@@ -1,0 +1,20 @@
+# Mac
+.DS_Store
+
+# IDE
+.*/
+
+# Python
+__pycache__/
+.python-version
+
+# Temp files
+*.tmp
+
+
+# coverage
+.coverage
+
+# result folder
+results/
+
